@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script>
+    let links = [
+      "https://datastudio.google.com/reporting/54cbafde-95c2-47c7-a64c-be41fae8d1f7/page/xKDBD",
+      "https://datastudio.google.com/reporting/54cbafde-95c2-47c7-a64c-be41fae8d1f7/page/p_r6uhfi964c",
+      "https://datastudio.google.com/reporting/54cbafde-95c2-47c7-a64c-be41fae8d1f7/page/p_lop11xcrfd",
+      "https://datastudio.google.com/reporting/ad854046-5ff8-433c-9203-9156693d0e7b/page/p_s9hkzjr2jd",
+      "https://datastudio.google.com/reporting/ad854046-5ff8-433c-9203-9156693d0e7b/page/p_q0f2quc12d"
+    ];
+
+    let delay = 60000; // 60 detik
+
+    setTimeout(() => {
+      let i = Math.floor(Date.now() / delay) % links.length;
+      let next = (i + 1) % links.length;
+
+      window.location.replace(links[next] + "?t=" + Date.now());
+    }, delay);
+  </script>
+</head>
+<body>
+</body>
+</html>
